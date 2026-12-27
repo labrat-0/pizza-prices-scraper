@@ -1,11 +1,27 @@
-# 🍕 Pizza Prices Scraper
+<div align="center">
 
-> **Real-time pizza pricing intelligence from America's top franchises. Track prices, monitor menu changes, and analyze QSR pricing strategies with structured, API-ready data.**
->
-> ✅ Domino's | Pizza Hut | Papa John's | Little Caesars
-> ✅ Location-based pricing (by ZIP code)
-> ✅ JSON output, MCP-ready for AI agents
-> ✅ Pay-per-result: $0.0005/item ($0.50 per 1,000)
+<a href="https://github.com/labrat-0/pizza-prices-scraper"><img src="https://raw.githubusercontent.com/labrat-0/pizza-prices-scraper/main/.github/hero.svg?v=202612271" alt="Pizza Prices Scraper: Menu prices from four big pizza chains." width="100%"></a>
+
+![python](https://img.shields.io/badge/python-playwright-2f3744?style=for-the-badge&labelColor=0c0f14&color=2f3744&logo=python&logoColor=edf3fb)
+![license](https://img.shields.io/badge/license-MIT-2f3744?style=for-the-badge&labelColor=0c0f14&color=2f3744)
+![status](https://img.shields.io/badge/status-archived-2f3744?style=for-the-badge&labelColor=0c0f14&color=2f3744)
+[![ratlabs](https://img.shields.io/badge/ratlabs-lab-2f3744?style=for-the-badge&labelColor=0c0f14&color=2f3744)](https://ratlabs.tech)
+
+</div>
+
+<h1 align="center">Pizza Prices Scraper</h1>
+
+<p align="center"><b>Domino's, Pizza Hut, Papa John's and Little Caesars prices by ZIP code, as JSON.</b></p>
+
+<p align="center">
+<a href="#what-data-does-it-extract"><b>Data</b></a> ·
+<a href="#input"><b>Input</b></a> ·
+<a href="#output"><b>Output</b></a> ·
+<a href="#limitations"><b>Limitations</b></a> ·
+<a href="#faq"><b>FAQ</b></a>
+</p>
+
+---
 
 ## What does it do?
 
@@ -16,12 +32,12 @@ Pizza Prices Scraper renders pizza franchise ordering pages with Playwright (hea
 
 ## Use cases
 
-- **Franchise Pricing Intelligence** — Monitor how franchises price identical pizzas across locations
-- **Menu Monitoring** — Track new pizza releases, price changes, promotional offers
-- **Market Research** — Compare QSR pricing strategies across the industry
-- **Menu Aggregation** — Feed pizza data into apps, chatbots, or recommendation engines
-- **AI Agent Integration** — Use as an MCP tool for AI agents researching food prices
-- **Financial Analysis** — Analyze pricing elasticity and promotional cycles for franchise investments
+- **Franchise Pricing Intelligence**: Monitor how franchises price identical pizzas across locations
+- **Menu Monitoring**: Track new pizza releases, price changes, promotional offers
+- **Market Research**: Compare QSR pricing strategies across the industry
+- **Menu Aggregation**: Feed pizza data into apps, chatbots, or recommendation engines
+- **AI Agent Integration**: Use as an MCP tool for AI agents researching food prices
+- **Financial Analysis**: Analyze pricing elasticity and promotional cycles for franchise investments
 
 ## What data does it extract?
 
@@ -85,7 +101,7 @@ Each record represents one pizza menu item from a franchise:
 }
 ```
 
-Output includes all fields for every result — no missing keys, ever.
+Output includes all fields for every result, with no missing keys, ever.
 
 ## What works well
 
@@ -100,17 +116,17 @@ The scraper performs best with modern pizza franchise sites that load menus dyna
 
 ## Limitations
 
-- **Test Actor Stage** — Current implementation uses heuristic extraction. Production version requires site-specific CSS selectors.
-- **Location Pricing** — Zip code input doesn't fully integrate location APIs on all sites. Some franchises require address entry.
-- **Menu Complexity** — Complex mix-and-match pizzas (custom toppings) are simplified as standard items.
-- **Heavy SPAs** — Pages taking >30 seconds to render may time out. Increase `timeoutSecs` if needed.
+- **Test Actor Stage**: Current implementation uses heuristic extraction. Production version requires site-specific CSS selectors.
+- **Location Pricing**: Zip code input doesn't fully integrate location APIs on all sites. Some franchises require address entry.
+- **Menu Complexity**: Complex mix-and-match pizzas (custom toppings) are simplified as standard items.
+- **Heavy SPAs**: Pages taking >30 seconds to render may time out. Increase `timeoutSecs` if needed.
 
 ## Cost
 
 This actor uses **pay-per-result (PPE) pricing**. You pay only for results you get.
 
 - **$0.50 per 1,000 results** ($0.0005 per pizza item)
-- **No proxy costs** — Playwright runs in Docker, direct connections only
+- **No proxy costs**: Playwright runs in Docker, direct connections only
 - **Free tier:** 25 results per run (no subscription required)
 
 **Pricing examples:**
@@ -169,7 +185,7 @@ Check the `extraction_notes` field. Most likely the menu structure changed or th
 
 ---
 
-## Built for the Agent Economy
+## For AI agents
 
 This actor is **MCP-ready** and designed for AI agent integration. Feed structured pizza pricing data into your agent pipelines for competitive analysis, menu monitoring, and market research automation.
 
@@ -183,4 +199,12 @@ This actor is **MCP-ready** and designed for AI agent integration. Feed structur
 
 ## License
 
-MIT — Free to use, modify, and distribute. Copyright © 2026 labrat0
+MIT: Free to use, modify, and distribute. Copyright © 2026 labrat0
+
+---
+
+<div align="center">
+
+<sub>Built by <a href="https://github.com/labrat-0">Mick Donahue</a> at <a href="https://ratlabs.tech">RatLabs</a> · <a href="https://mickdonahue.io">write-ups</a></sub>
+
+</div>
