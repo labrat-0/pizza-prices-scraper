@@ -1,8 +1,8 @@
 <div align="center">
 
-<a href="https://github.com/labrat-0/pizza-prices-scraper"><img src="https://raw.githubusercontent.com/labrat-0/pizza-prices-scraper/main/.github/hero.svg?v=202612271" alt="Pizza Prices Scraper: Menu prices from four big pizza chains." width="100%"></a>
+<a href="https://github.com/labrat-0/pizza-prices-scraper"><img src="https://cdn.jsdelivr.net/gh/labrat-0/pizza-prices-scraper@49c1f33e0d951bd2bedee72ccc889b147c164442/.github/hero.svg" alt="Pizza Prices Scraper: Menu prices from four big pizza chains." width="100%"></a>
 
-<a href="https://ratlabs.tech"><img src="https://raw.githubusercontent.com/labrat-0/pizza-prices-scraper/main/.github/badges.svg?v=1" alt="python: playwright, license: MIT, status: archived, ratlabs: lab" width="633"></a>
+<a href="https://ratlabs.tech"><img src="https://cdn.jsdelivr.net/gh/labrat-0/pizza-prices-scraper@49c1f33e0d951bd2bedee72ccc889b147c164442/.github/badges.svg" alt="python: playwright, license: MIT, status: archived, ratlabs: lab" width="633"></a>
 
 </div>
 
